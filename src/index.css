@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+body {
+  @apply bg-slate-900 text-white;
+}
+
+
+#card-List::-webkit-scrollbar{
+
+    display: none;
+     
+}
